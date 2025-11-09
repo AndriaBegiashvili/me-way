@@ -1,0 +1,17 @@
+{
+    "compilerOptions": {
+      "target": "ES2021",
+      "module": "CommonJS",
+      "baseUrl": ".",
+      "paths": {
+        "@car/utils": ["packages/utils/src"],
+        "@car/config": ["packages/config/src"],
+        "@car/api": ["packages/api/src"],
+        "@car/ui": ["packages/ui/src"]
+      },
+      "strict": true,
+      "esModuleInterop": true,
+      "skipLibCheck": true
+    }
+  }
+  
